@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "6df86cac5d6d03fc84762eda17f53f06",
+    "content-hash": "b7f08d4b766c5b24d8ebf7406171a996",
     "packages": [
         {
             "name": "brick/math",
@@ -6920,7 +6920,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-10-05T13:12:12+00:00"
+            "time": "2026-10-05T13:12:12+00:00",
+            "published-time": "2026-10-05T13:12:50+00:00"
         },
         {
             "name": "composer/xdebug-handler",
@@ -11248,16 +11249,16 @@
         },
         {
             "name": "sinemacula/coding-standards",
-            "version": "v1.29.0",
+            "version": "v1.33.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sinemacula/coding-standards.git",
-                "reference": "5d02cc0ac5c00dbdda65893fa5b19ab7bf374a0c"
+                "reference": "fac738e0fcfae05016cd9058c11679ad7344f495"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sinemacula/coding-standards/zipball/5d02cc0ac5c00dbdda65893fa5b19ab7bf374a0c",
-                "reference": "5d02cc0ac5c00dbdda65893fa5b19ab7bf374a0c",
+                "url": "https://api.github.com/repos/sinemacula/coding-standards/zipball/fac738e0fcfae05016cd9058c11679ad7344f495",
+                "reference": "fac738e0fcfae05016cd9058c11679ad7344f495",
                 "shasum": ""
             },
             "require": {
@@ -11305,29 +11306,30 @@
             "description": "Centralized coding standards, static analysis configurations, and code quality tooling for all Sine Macula repositories.",
             "support": {
                 "issues": "https://github.com/sinemacula/coding-standards/issues",
-                "source": "https://github.com/sinemacula/coding-standards/tree/v1.29.0"
+                "source": "https://github.com/sinemacula/coding-standards/tree/v1.33.1"
             },
-            "time": "2026-11-10T00:12:44+00:00"
+            "time": "2026-12-30T16:34:09+00:00",
+            "published-time": "2026-12-30T16:34:33+00:00"
         },
         {
             "name": "sinemacula/coding-standards-laravel",
-            "version": "v1.7.1",
+            "version": "v1.8.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sinemacula/coding-standards-laravel.git",
-                "reference": "23ae73fae9675a36325b19a29de7267f02ece6f9"
+                "reference": "a5f9b069be3ffa6f68d3328ac9a7431aa1d5dce8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sinemacula/coding-standards-laravel/zipball/23ae73fae9675a36325b19a29de7267f02ece6f9",
-                "reference": "23ae73fae9675a36325b19a29de7267f02ece6f9",
+                "url": "https://api.github.com/repos/sinemacula/coding-standards-laravel/zipball/a5f9b069be3ffa6f68d3328ac9a7431aa1d5dce8",
+                "reference": "a5f9b069be3ffa6f68d3328ac9a7431aa1d5dce8",
                 "shasum": ""
             },
             "require": {
                 "composer/semver": "^3.0",
                 "friendsofphp/php-cs-fixer": "^3.0",
                 "php": "^8.3",
-                "sinemacula/coding-standards": "^1.29.0"
+                "sinemacula/coding-standards": "^1.31.3"
             },
             "require-dev": {
                 "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
@@ -11372,9 +11374,10 @@
             "description": "Laravel-specific coding standards, static-analysis rules, and code-quality tooling for Sine Macula's Laravel repositories.",
             "support": {
                 "issues": "https://github.com/sinemacula/coding-standards-laravel/issues",
-                "source": "https://github.com/sinemacula/coding-standards-laravel/tree/v1.7.1"
+                "source": "https://github.com/sinemacula/coding-standards-laravel/tree/v1.8.0"
             },
-            "time": "2026-11-10T01:04:21+00:00"
+            "time": "2026-11-23T22:19:11+00:00",
+            "published-time": "2026-11-23T22:19:34+00:00"
         },
         {
             "name": "slevomat/coding-standard",
@@ -12573,5 +12576,5 @@
     "platform-overrides": {
         "php": "8.3.0"
     },
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }
