@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.4](https://github.com/sinemacula/laravel-modular-template/compare/v1.0.3...v1.0.4) (2026-12-30)
+
+
+### Bug Fixes
+
+* **deps:** resolve the lock file for the minimum PHP version ([#115](https://github.com/sinemacula/laravel-modular-template/issues/115)) ([05d9c4e](https://github.com/sinemacula/laravel-modular-template/commit/05d9c4e37ed12ee57cda644c7f7314ee20e7deb2))
+
 ## [1.0.3](https://github.com/sinemacula/laravel-modular-template/compare/v1.0.2...v1.0.3) (2026-11-10)
 
 
